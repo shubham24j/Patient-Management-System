@@ -1,0 +1,17 @@
+# Maven build folder
+/target/
+
+# IntelliJ files
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# H2 database files (if file-based later)
+*.mv.db
+*.trace.db

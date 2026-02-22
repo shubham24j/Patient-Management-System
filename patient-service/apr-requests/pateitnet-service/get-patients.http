@@ -1,0 +1,9 @@
+### GET request to get all patients
+GET http://localhost:4000/patients
+
+### LOGIN
+# @no-cookie-jar
+POST http://localhost:4000/login
+Content-Type: application/x-www-form-urlencoded
+
+username=user&password=64022a3c-9464-4ff6-b41c-db78ea65fcff
